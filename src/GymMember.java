@@ -60,6 +60,7 @@ public class GymMember {
         }
         this.membershipPrice = membershipPrice;
     }
+
     public void activateMembership() {
         this.active = true;
     }
